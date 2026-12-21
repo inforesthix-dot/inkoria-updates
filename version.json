@@ -1,7 +1,8 @@
 {
   "version": "2.3.2",
   "release_date": "2026-12-21",
-  "title": "InkOriA v2.3.2",
-  "notes": "In-app auto-updater live test.",
-  "zip_url": "https://github.com/inforesthix-dot/inkoria-updates/releases/download/v2.2.4/InkOria2.3.2.zip"
+  "notes": "Settings, Local Admin permissions, receipt layout and printing",
+  "zip_url": "https://github.com/inforesthix-dot/inkoria-updates/releases/download/v2.3.2/InkOria2.3.2.zip",
+  "sha256": "4724599fffbbe4166bc9380e616cc6942bea9770049ffcc85d57e26e3b306277",
+  "signature": "7dd2b8694b0ff2d1ca7c3e53f1886c1673386fe8be17ddf2d38ed78d783721588d1e7f2398883e016fb408b3947b269c1d6297c7f02c3c9ec25cf9eabcebc900"
 }
