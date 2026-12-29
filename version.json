@@ -1,8 +1,9 @@
 {
-  "version": "2.3.3",
-  "release_date": "2026-12-22",
-  "notes": "Payment routing, bank projections, expense accounts, settings navigation and window fixes",
-  "zip_url": "https://github.com/inforesthix-dot/inkoria-updates/releases/download/v2.3.3/InkOria2.3.3.zip",
-  "sha256": "98cdfe06af254e95535a2533273eaeca7deccf2230d41e2ee6745c6a2fe0079d",
-  "signature": "fd08cd39bdd99fef78956ca3464ec9b2456da4eb8fdb62a1485795a8fba427c77002c196ecd574a78d95e8a14bc82807c6aa06504eac5bdade8869aa9b93f402"
+  "version": "2.5.3",
+  "sha256": "1cef9e5091a435d1e0c8ceb8587ac076835800ebf51727974cd7da9f66ed8a16",
+  "zip_url": "https://raw.githubusercontent.com/inforesthix-dot/inkoria-updates/main/releases/InkOria2.5.3.zip",
+  "title": "Backup restore, WhatsApp status, reports",
+  "notes": "A backup now restores into a new installation. WhatsApp status is right in Business setup. Stock used on jobs is counted for each company. The profit from the books comes first.",
+  "release_date": "2026-12-29",
+  "signature": "c6eead3f82c06d4486ae3e280590cfd5322ce7f0f492b27d4121d57fab3ddea4bc46eb4f4ff001324f657b977307ab417e6a8491f61505f0ac2ebe678e2f4404"
 }
