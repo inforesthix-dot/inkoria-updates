@@ -1,9 +1,9 @@
 {
-  "version": "2.5.3",
-  "sha256": "1cef9e5091a435d1e0c8ceb8587ac076835800ebf51727974cd7da9f66ed8a16",
-  "zip_url": "https://raw.githubusercontent.com/inforesthix-dot/inkoria-updates/main/releases/InkOria2.5.3.zip",
-  "title": "Backup restore, WhatsApp status, reports",
-  "notes": "A backup now restores into a new installation. WhatsApp status is right in Business setup. Stock used on jobs is counted for each company. The profit from the books comes first.",
-  "release_date": "2026-12-29",
-  "signature": "c6eead3f82c06d4486ae3e280590cfd5322ce7f0f492b27d4121d57fab3ddea4bc46eb4f4ff001324f657b977307ab417e6a8491f61505f0ac2ebe678e2f4404"
+  "version": "2.6.7",
+  "sha256": "dfd3f25c8e2f8d1b270a0a195176c8b2c005de775e69e1ecdefdbe09a7b2457b",
+  "zip_url": "https://raw.githubusercontent.com/inforesthix-dot/inkoria-updates/main/releases/InkOria2.6.7.zip",
+  "title": "Backup choices, company balances, branding preview",
+  "notes": "Cloud backup and status reports start only when an Admin agrees. Bank and cash balances show one company at a time. Branding shows a preview before you save. Learn InkOria shows only the parts you use. System health no longer asks to reopen InkOria without need. Make a backup before you update.",
+  "release_date": "2027-01-02",
+  "signature": "635117583b8c5af56d6c40d2afa673b7d4a573ca1441df61922c3448f45ee9b03dadd319224b1933bc73540a9efe119c3ea2155905573a019a07a2f217039706"
 }
